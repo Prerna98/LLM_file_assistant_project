@@ -1,0 +1,24 @@
+John Doe
+Software Engineer
+
+Email: john.doe@email.com
+Phone: 555-123-4567
+
+Professional Summary:
+Experienced Software Engineer with 5+ years of experience in backend development.
+
+Skills:
+- Python
+- Django
+- REST APIs
+- SQL
+- Git
+
+Work Experience:
+Backend Developer at TechSolutions Inc (2020–Present)
+- Built RESTful APIs using Python and Django
+- Improved database performance by 30%
+- Collaborated with cross-functional teams
+
+Education:
+B.Sc. in Computer Science

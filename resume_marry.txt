@@ -1,0 +1,22 @@
+Mary Smith
+Data Analyst
+
+Email: mary.smith@email.com
+Phone: 555-987-6543
+
+Professional Summary:
+Detail-oriented Data Analyst with strong experience in data visualization and reporting.
+
+Skills:
+- Excel
+- Tableau
+- SQL
+- Power BI
+
+Work Experience:
+Data Analyst at DataCorp (2019–Present)
+- Created dashboards and business reports
+- Performed statistical analysis on large datasets
+
+Education:
+B.Sc. in Statistics

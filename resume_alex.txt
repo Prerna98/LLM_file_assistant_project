@@ -1,0 +1,24 @@
+Alex Kumar
+Machine Learning Engineer
+
+Email: alex.kumar@email.com
+Phone: 555-222-3333
+
+Professional Summary:
+Machine Learning Engineer specializing in AI model deployment and Python development.
+
+Skills:
+- Python
+- TensorFlow
+- PyTorch
+- Scikit-learn
+- Docker
+
+Work Experience:
+ML Engineer at AI Labs (2021–Present)
+- Developed predictive models using Python
+- Built ML pipelines
+- Deployed models to production
+
+Education:
+M.Sc. in Artificial Intelligence
